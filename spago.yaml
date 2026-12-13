@@ -1,1 +1,52 @@
-spago.go.yaml
+package:
+  name: variant
+  dependencies:
+    - control
+    - enums
+    - foldable-traversable
+    - lists
+    - maybe
+    - partial
+    - prelude
+    - type-equality
+    - unsafe-coerce
+
+  test:
+    main: Test.Main
+    dependencies:
+      - assert
+      - effect
+      - either
+      - record
+      - tuples
+
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    assert:
+      path: "../gopurs-assert"
+    console:
+      path: "../gopurs-console"
+    effect:
+      path: "../gopurs-effect"
+    enums:
+      path: "../gopurs-enums"
+    foldable-traversable:
+      path: "../gopurs-foldable-traversable"
+    functions:
+      path: "../gopurs-functions"
+    lazy:
+      path: "../gopurs-lazy"
+    partial:
+      path: "../gopurs-partial"
+    prelude:
+      path: "../gopurs-prelude"
+    record:
+      path: "../gopurs-record"
+    refs:
+      path: "../gopurs-refs"
+    unfoldable:
+      path: "../gopurs-unfoldable"
+    unsafe-coerce:
+      path: "../gopurs-unsafe-coerce"
